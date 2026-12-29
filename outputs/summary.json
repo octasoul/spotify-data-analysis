@@ -1,0 +1,20 @@
+{
+  "rows": 3500,
+  "columns": 18,
+  "missing_values": 0,
+  "mean_popularity": 64.13,
+  "median_streams_millions": 19.46,
+  "top_genre_by_popularity": "Hip-Hop",
+  "top_genre_popularity": 70.666,
+  "explicit_mean_popularity": 68.92,
+  "clean_mean_popularity": 62.08,
+  "explicit_welch_t": 13.723,
+  "explicit_welch_p": 3.58962553346665e-41,
+  "genre_anova_f": 193.312,
+  "genre_anova_p": 7.20513489489455e-243,
+  "corr_energy_loudness": 0.8433,
+  "corr_acoustic_energy": -0.5889,
+  "corr_danceability_popularity": 0.3034,
+  "duration_2012_min": 3.526,
+  "duration_2026_min": 3.071
+}
